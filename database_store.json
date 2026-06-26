@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Alice Administrator",
+      "email": "admin@tiffin.com",
+      "phone": "+1 (555) 019-2834",
+      "address": "Admin Suite 100, Central Plaza",
+      "role": "Admin",
+      "createdAt": "2026-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_delivery",
+      "name": "Sam Speed Delivery",
+      "email": "delivery@tiffin.com",
+      "phone": "+1 (555) 014-9988",
+      "address": "Delivery Hub Delta",
+      "role": "Delivery",
+      "createdAt": "2026-01-02T10:00:00.000Z"
+    },
+    {
+      "id": "usr_john",
+      "name": "John Doe (Developer)",
+      "email": "animeloveranimelover72@gmail.com",
+      "phone": "+1 (555) 012-3456",
+      "address": "Apt 4B, 742 Evergreen Terrace, Springfield",
+      "role": "User",
+      "organizationId": "org_techcorp",
+      "tiffinCredits": 1,
+      "createdAt": "2026-05-15T08:30:00.000Z"
+    },
+    {
+      "id": "usr_mary",
+      "name": "Mary Smith",
+      "email": "mary@tiffin.com",
+      "phone": "+1 (555) 018-7654",
+      "address": "101 Maple Avenue, Oakridge",
+      "role": "User",
+      "tiffinCredits": 15,
+      "createdAt": "2026-05-16T09:15:00.000Z"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org_techcorp",
+      "name": "TechCorp Headquarters",
+      "address": "99 Technology Drive, Silicon Valley",
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "org_biolabs",
+      "name": "BioLabs Research Inc",
+      "address": "246 Science Parkway, Biotech Circle",
+      "createdAt": "2026-01-10T08:00:00.000Z"
+    }
+  ],
+  "subscriptions": [],
+  "deliveries": [],
+  "nonServiceDays": [
+    {
+      "id": "nsd_1",
+      "date": "2026-05-25",
+      "description": "Memorial Day Holiday",
+      "createdAt": "2026-05-20T14:57:09.537Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_1",
+      "userId": "usr_john",
+      "title": "Welcome to Tiffin System!",
+      "message": "Your subscription setup can be fully managed here. Notice that Sundays are non-deliverable, but admin holidays automatically extend your plan!",
+      "type": "success",
+      "timestamp": "2026-05-20T14:57:09.537Z",
+      "read": false
+    }
+  ]
+}

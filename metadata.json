@@ -1,0 +1,6 @@
+{
+  "name": "Tiffin Meal Order Management System",
+  "description": "A production-grade Meal Order and Subscription Management system for Users, Delivery Personnel, and Admins featuring dynamic calendar dates, non-deliverable Sundays, admin-blocked day extensions, and real-time status updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
